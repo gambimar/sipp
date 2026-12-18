@@ -1,3 +1,5 @@
+> **Monocular Personalization of BSIP is now available!** [Check out SIPP 2.0](https://github.com/biomac-group/sipp2/)
+
 > **⚠️ Erratum:** A coordinate-frame error in the body segment inertial parameters (CoM and inertia) of the SIPP-based models was found after publication. See [ERRATA.md](ERRATA.md) for details and corrected numbers. **All issues have been corrected in the uploaded Zenodo / SimTK datasets** - please re-download them if you obtained them earlier.
 
 # SIPP
